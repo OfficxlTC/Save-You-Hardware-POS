@@ -1,0 +1,11 @@
+{
+  "name": "Save You Well Hardware POS",
+  "short_name": "SYW POS",
+  "description": "Offline-first hardware shop point of sale",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#10243a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

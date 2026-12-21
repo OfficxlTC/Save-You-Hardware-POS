@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10243a"><meta name="description" content="Offline-first point of sale for Save You Well Hardware">
+  <title>SAVE YOU WELL HARDWARE · POS</title>
+  <link rel="manifest" href="manifest.json"><link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="login-screen" class="login-screen"></div>
+  <div id="pos-shell" class="pos-shell" hidden>
+    <aside id="sidebar" class="sidebar"></aside>
+    <main class="main-area">
+      <header id="topbar" class="topbar"></header>
+      <section id="view" class="view" tabindex="-1"></section>
+    </main>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
