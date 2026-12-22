@@ -12,12 +12,8 @@ node server.js
 
 Open `http://localhost:4173`. The server uses only Node's built-in modules. No package installation or internet is needed. Use Chrome or Edge to install the PWA from the browser's install icon. Visit the local app once before going offline so its service worker can cache the app shell.
 
-## Demo accounts
-
-- Admin: `admin` / `admin123`
-- Cashier: `cashier` / `1234`
-
-Demo credentials are for local evaluation only. Change them in User Management before real shop use. The local browser profile and device must be protected; this prototype does not provide server-grade identity or device encryption.
+## Accounts
+The first run asks you to create an admin and a cashier login. Each user can change their own under Account settings.
 
 ## Included workflows
 
