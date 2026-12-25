@@ -102,8 +102,6 @@ async function recordPayment(name){
 syncPending=async function(){
   const endpoint=window.POS_SYNC_URL;
   if(syncInFlight||!sessionUser||!navigator.onLine||!endpoint){refreshNetworkStatus();return}
-  const key=deviceKey();
-  if(!key)return;
   syncInFlight=true;
   try{
     await queueExisting();
@@ -113,8 +111,8 @@ syncPending=async function(){
     for(const batch of [queue.filter(o=>!newTypes.includes(o.type)),queue.filter(o=>newTypes.includes(o.type))]){
       if(!batch.length)continue;
       try{
-        const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','x-device-key':key},body:JSON.stringify({deviceId:await deviceId(),operations:batch}),signal:AbortSignal.timeout(20000)});
-        if(res.status===401){localStorage.removeItem('swy-device-key');throw new Error('The device key was rejected.')}
+        const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({deviceId:await deviceId(),operations:batch}),signal:AbortSignal.timeout(20000)});
+        if(res.status===403)throw new Error('This till is not approved on the server yet.');
         if(!res.ok)throw new Error(`The server answered with error ${res.status}.`);
         const ids=new Set((await res.json()).acknowledged||[]);
         for(const op of batch)if(ids.has(op.id))await del('syncQueue',op.id);
@@ -162,5 +160,5 @@ renderApp=async function(){
 document.addEventListener('click',async e=>{
   const pay=e.target.closest('[data-pay]');
   if(pay)await recordPayment(pay.dataset.pay);
-  if(e.target.closest('#sync-now')){keyAsked=false;await syncPending()}
+  if(e.target.closest('#sync-now'))await syncPending();
 });
