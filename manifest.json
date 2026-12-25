@@ -1,30 +1,18 @@
 {
-  "name": "Save You Well Hardware POS",
-  "short_name": "SYW POS",
-  "description": "Offline-first hardware shop point of sale",
+  "name": "Save You Well Investments POS",
+  "short_name": "SYI POS",
+  "description": "Save You Well Investments point of sale system",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f6f9",
-  "theme_color": "#10203a",
+  "background_color": "#ffffff",
+  "theme_color": "#073da8",
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
     {
       "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }

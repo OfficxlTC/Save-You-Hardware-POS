@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="29" fill="#10203a"/><path d="M31 26h47c12 0 20 7 20 18 0 8-4 13-11 16 10 2 16 9 16 20 0 15-11 23-28 23H31V26zm23 17v11h21c4 0 7-2 7-6s-3-5-7-5H54zm0 28v14h23c5 0 8-2 8-7s-3-7-8-7H54z" fill="#0d57cf"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Save You Well Investments POS</title><desc id="desc">Blue Save You Well Investments SYI logo with POS beneath.</desc>
+<rect width="1200" height="900" fill="#fff"/>
+<defs><path id="arc" d="M 115,570 A 485,485 0 0 1 1085,570"/></defs>
+<text fill="#073da8" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="2"><textPath href="#arc" startOffset="50%" text-anchor="middle">SAVE YOU WELL INVESTMENTS</textPath></text>
+<g fill="none" stroke="#0755d4" stroke-width="9" stroke-linecap="round"><path d="M112 610 Q110 690 168 748"/><path d="M1088 610 Q1090 690 1032 748"/></g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="900" fill="#073da8" text-anchor="middle">
+<text x="600" y="630" font-size="330" letter-spacing="-28">SYI</text>
+<text x="600" y="815" font-size="145" letter-spacing="5">POS</text>
+</g>
+<g stroke="#0755d4" stroke-width="8" stroke-linecap="round"><path d="M105 790 H350"/><path d="M850 790 H1095"/></g>
+</svg>

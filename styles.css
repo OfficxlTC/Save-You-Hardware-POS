@@ -31,3 +31,6 @@ body{font-weight:600;background-color:var(--canvas);background-image:linear-grad
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
 .button.primary,.button.primary:hover,.logo-mark{color:#fff}.nav-icon{color:#8bb4f8}.nav-link.active{box-shadow:inset 3px 0 #8bb4f8}
+
+/* Save You Well Investments POS brand mark */
+.brand-logo{display:block;object-fit:contain;background:#fff;border-radius:10px}.login-brand{justify-content:center;margin-bottom:26px}.login-logo{width:min(100%,300px);height:auto;max-height:210px}.side-brand{justify-content:center;padding:4px 3px 20px}.sidebar-logo{width:100%;max-width:190px;height:auto;max-height:112px}.sidebar[style*="62px"] .sidebar-logo{max-width:48px}
